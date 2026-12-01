@@ -3,7 +3,7 @@
     "slug": "business-operations-manager-strategy-operations",
     "name": "Business Operations Manager / Strategy & Operations",
     "count": 6,
-    "newCount": 2,
+    "newCount": 1,
     "skills": [
       "Business Strategy / Systems Thinking\u2026",
       "SQL & Analytics / Product & Business\u2026",
@@ -11,25 +11,25 @@
     ]
   },
   {
-    "slug": "strategic-partnerships-alliances-manager",
-    "name": "Strategic Partnerships / Alliances Manager",
-    "count": 6,
-    "newCount": 2,
+    "slug": "ai-hardware-accelerator-systems-engineer",
+    "name": "AI Hardware & Accelerator Systems Engineer",
+    "count": 5,
+    "newCount": 0,
     "skills": [
-      "Platform Strategy / Ecosystem Strateg\u2026",
-      "Business Cases / Unit Economics / Par\u2026",
-      "APIs / AI Platform / Product Partners\u2026"
+      "Hardware Engineering / GPU Computing\u2026",
+      "GPU Computing / AI Inference & Perfor\u2026",
+      "Distributed Systems / Networking / GP\u2026"
     ]
   },
   {
-    "slug": "senior-manager-machine-learning-engineering",
-    "name": "Senior Manager, Machine Learning Engineering",
-    "count": 6,
-    "newCount": 1,
+    "slug": "openai-ai-engineer-applied-ai-engineer",
+    "name": "OpenAI AI Engineer / Applied AI Engineer",
+    "count": 5,
+    "newCount": 0,
     "skills": [
-      "ML Systems / MLOps / Platform Enginee\u2026",
-      "Data Pipelines / Feature Stores / Ann\u2026",
-      "PyTorch / DDP / GPU Compute / Serving\u2026"
+      "OpenAI API / Responses API / Model Se\u2026",
+      "Agents SDK / Tool Calling / Hosted To\u2026",
+      "System Scoping / File Search / Web Se\u2026"
     ]
   }
 ]
