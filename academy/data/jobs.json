@@ -14,7 +14,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-engineer": {
 "companies": [
@@ -40,7 +40,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-evaluation-reliability-engineer": {
 "companies": [
@@ -76,7 +76,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-inference-performance-engineer": {
 "companies": [
@@ -111,7 +111,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-platform-engineer": {
 "companies": [
@@ -126,7 +126,7 @@
 "state": "NY",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Hardware Design Engineer, AI for Chip Design",
@@ -156,7 +156,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-product-manager": {
 "companies": [
@@ -170,7 +170,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Product Manager, ChatGPT Sites",
@@ -179,7 +179,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Product Manager, Ads Format",
@@ -218,7 +218,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-research-engineer": {
 "companies": [
@@ -253,7 +253,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-security-engineer": {
 "companies": [
@@ -268,7 +268,7 @@
 "state": "NY",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Hardware Design Engineer, AI for Chip Design",
@@ -298,7 +298,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-solutions-engineer": {
 "companies": [
@@ -324,7 +324,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-support-engineer": {
 "companies": [
@@ -350,7 +350,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "technical-program-manager-ai-ml": {
 "companies": [
@@ -365,7 +365,7 @@
 "state": "MA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Engineering Manager, AI for Law",
@@ -374,7 +374,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Manager, Account Executive - Strategic  AI Native Businesses",
@@ -413,7 +413,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "compliance-risk-ai-consultant": {
 "companies": [
@@ -439,7 +439,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "data-center-ai-infrastructure-engineer": {
 "companies": [
@@ -453,7 +453,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Hardware Design Engineer, AI for Chip Design",
@@ -474,7 +474,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "data-scientist": {
 "companies": [
@@ -491,7 +491,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "devops-site-reliability-engineer": {
 "companies": [
@@ -508,7 +508,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "finance-ai-consultant": {
 "companies": [
@@ -525,7 +525,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "forward-deployed-engineer": {
 "companies": [
@@ -539,7 +539,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/832094fd-4d89-4fe4-bc18-9ba88d347a18",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
@@ -560,7 +560,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "healthcare-ai-consultant": {
 "companies": [
@@ -577,7 +577,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "legal-ai-consultant": {
 "companies": [
@@ -591,10 +591,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/832094fd-4d89-4fe4-bc18-9ba88d347a18",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "machine-learning-engineer": {
 "companies": [
@@ -611,7 +611,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "personal-executive-development": {
 "companies": [
@@ -655,7 +655,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "product-marketing-manager": {
 "companies": [
@@ -678,7 +678,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/d6870f09-938d-4fc8-bdbe-7f557b3c659c",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Creative Prototyper, Business Marketing",
@@ -717,7 +717,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "product-operations-manager": {
 "companies": [
@@ -731,7 +731,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
 "postedDate": "2026-12-05",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Product Policy Manager, Technical Policy",
@@ -740,7 +740,7 @@
 "state": "MA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Product Policy Manager, Product Risk",
@@ -770,7 +770,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "product-security-engineer": {
 "companies": [
@@ -784,7 +784,7 @@
 "state": "NY",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Security Software Engineer, Claude Code",
@@ -796,7 +796,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "quantitative-finance-fintech-engineer": {
 "companies": [
@@ -813,7 +813,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "responsible-ai-manager": {
 "companies": [
@@ -827,7 +827,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Manager, Applied AI Engineering (SMB & Mid-Market)",
@@ -839,7 +839,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "revenue-operations-manager": {
 "companies": [
@@ -856,7 +856,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "sales-revenue-ai-consultant": {
 "companies": [
@@ -882,7 +882,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "sales-engineer-solutions-consultant": {
 "companies": [
@@ -908,7 +908,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "senior-leadership": {
 "companies": [
@@ -925,7 +925,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "senior-manager-machine-learning-engineering": {
 "companies": [
@@ -940,7 +940,7 @@
 "state": null,
 "url": "https://job-boards.greenhouse.io/metropolis/jobs/8225920003",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Learning Specialist, Forward-Deployed Engineering",
@@ -958,7 +958,7 @@
 "state": null,
 "url": "https://job-boards.greenhouse.io/metropolis/jobs/8225919003",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Engineering Manager, AI for Law",
@@ -967,7 +967,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Staff Machine Learning Engineer, Growth",
@@ -976,7 +976,7 @@
 "state": null,
 "url": "https://job-boards.greenhouse.io/metropolis/jobs/8225918003",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Manager, Applied AI Engineering (SMB & Mid-Market)",
@@ -988,7 +988,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "technical-manager": {
 "companies": [
@@ -1005,7 +1005,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-research-scientist-applied-scientist": {
 "companies": [
@@ -1046,7 +1046,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Sourcer, Applied Engineering Leadership",
@@ -1058,7 +1058,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-experience-designer-agentic-ux-designer": {
 "companies": [
@@ -1084,7 +1084,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-hardware-accelerator-systems-engineer": {
 "companies": [
@@ -1119,7 +1119,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-agent-engineer-agentic-systems-engineer": {
 "companies": [
@@ -1181,7 +1181,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "it-support-specialist-it-technician": {
 "companies": [
@@ -1225,7 +1225,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "business-operations-manager-strategy-operations": {
 "companies": [
@@ -1261,7 +1261,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "enterprise-account-executive-ai-sales": {
 "companies": [
@@ -1294,7 +1294,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501827008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Executive Recruiting Coordinator",
@@ -1312,7 +1312,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501828008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Sales Compensation Operations Analyst",
@@ -1324,7 +1324,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -1339,7 +1339,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501827008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Public Sector Partnerships Program Manager",
@@ -1357,7 +1357,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501828008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Data Scientist, Experimentation Partnerships",
@@ -1366,7 +1366,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Manager, Strategic Account Executive, Energy & Resources",
@@ -1375,7 +1375,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501829008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Strategic Intelligence Analyst, Model Behavior and Alignment",
@@ -1384,10 +1384,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "financial-controller-comptroller-cfo": {
 "companies": [
@@ -1404,7 +1404,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "crm-engineer-salesforce-revenue-systems-engineer": {
 "companies": [
@@ -1421,7 +1421,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "gtm-growth-engineer-revenue-ai-engineer": {
 "companies": [
@@ -1457,7 +1457,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "claude-ai-engineer-anthropic-platform-engineer": {
 "companies": [
@@ -1489,7 +1489,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
 "postedDate": "2026-12-05",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Offensive Hardware Security Engineer, Platform Security",
@@ -1498,7 +1498,7 @@
 "state": "NY",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501536008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Staff+ Software Engineer, Internal Tooling Platform",
@@ -1510,7 +1510,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "openai-ai-engineer-applied-ai-engineer": {
 "companies": [
@@ -1563,7 +1563,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "snowflake-cortex-ai-engineer-cortex-code-agents-engineer": {
 "companies": [
@@ -1577,10 +1577,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/snowflake/33082967-4ade-4094-a267-9bb670c70ec7",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "oracle-oci-ai-engineer-enterprise-ai-agent-engineer": {
 "companies": [
@@ -1615,7 +1615,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "full-stack-engineer": {
 "companies": [
@@ -1632,7 +1632,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ai-agent-developer": {
 "companies": [
@@ -1649,7 +1649,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "marketing-manager": {
 "companies": [
@@ -1675,7 +1675,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "conversational-ai-engineer": {
 "companies": [
@@ -1701,7 +1701,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "product-manager-agentic-commerce": {
 "companies": [
@@ -1727,7 +1727,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
@@ -1742,7 +1742,7 @@
 "state": "MA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499871008",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Engineering Manager, AI for Law",
@@ -1751,7 +1751,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/cac51f7d-d5d8-482b-96c0-beb3aabf5ff5",
 "postedDate": "2026-12-04",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Manager, Account Executive - Strategic  AI Native Businesses",
@@ -1790,7 +1790,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "monetization-manager": {
 "companies": [
@@ -1807,7 +1807,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 },
 "ad-tech-manager-advertising-technology-manager": {
 "companies": [
@@ -1842,6 +1842,6 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-05"
+"asOf": "2026-12-06"
 }
 }
