@@ -1,35 +1,35 @@
 [
   {
-    "slug": "business-operations-manager-strategy-operations",
-    "name": "Business Operations Manager / Strategy & Operations",
+    "slug": "strategic-partnerships-alliances-manager",
+    "name": "Strategic Partnerships / Alliances Manager",
+    "count": 6,
+    "newCount": 2,
+    "skills": [
+      "Platform Strategy / Ecosystem Strateg\u2026",
+      "Business Cases / Unit Economics / Par\u2026",
+      "APIs / AI Platform / Product Partners\u2026"
+    ]
+  },
+  {
+    "slug": "technical-program-manager-ai-ml",
+    "name": "Technical Program Manager, AI/ML",
     "count": 6,
     "newCount": 1,
     "skills": [
-      "Business Strategy / Systems Thinking\u2026",
-      "SQL & Analytics / Product & Business\u2026",
-      "Financial Modeling / Forecasting / Bu\u2026"
+      "Models / data / training / inference\u2026",
+      "Program framing / functional requirem\u2026",
+      "Offline/online metrics / golden sets\u2026"
     ]
   },
   {
-    "slug": "ai-hardware-accelerator-systems-engineer",
-    "name": "AI Hardware & Accelerator Systems Engineer",
-    "count": 5,
-    "newCount": 0,
+    "slug": "technical-program-manager-ai-inference",
+    "name": "Technical Program Manager, AI Inference",
+    "count": 6,
+    "newCount": 1,
     "skills": [
-      "Hardware Engineering / GPU Computing\u2026",
-      "GPU Computing / AI Inference & Perfor\u2026",
-      "Distributed Systems / Networking / GP\u2026"
-    ]
-  },
-  {
-    "slug": "openai-ai-engineer-applied-ai-engineer",
-    "name": "OpenAI AI Engineer / Applied AI Engineer",
-    "count": 5,
-    "newCount": 0,
-    "skills": [
-      "OpenAI API / Responses API / Model Se\u2026",
-      "Agents SDK / Tool Calling / Hosted To\u2026",
-      "System Scoping / File Search / Web Se\u2026"
+      "Prefill/decode / GPU memory / model s\u2026",
+      "Critical path / dependencies / RACI /\u2026",
+      "TTFT / ITL / throughput / GPU utiliza\u2026"
     ]
   }
 ]
