@@ -5,6 +5,15 @@
 ],
 "jobs": [
 {
+"title": "Area Lead, Data Center Security - (Texas East)",
+"company": "Anthropic",
+"location": "Dallas, TX",
+"state": "TX",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499504008",
+"postedDate": "2026-12-07",
+"isNew": true
+},
+{
 "title": "Strategy & Operations Lead, Marketplace and Tech Partnerships",
 "company": "Anthropic",
 "location": "San Francisco, CA | New York City, NY | Seattle, WA",
@@ -14,7 +23,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-engineer": {
 "companies": [
@@ -40,23 +49,13 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-evaluation-reliability-engineer": {
 "companies": [
-"Anthropic",
 "OpenAI"
 ],
 "jobs": [
-{
-"title": "Staff+ Site Reliability Engineer, Fleet & Capacity",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY | Seattle, WA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5499333008",
-"postedDate": "2026-12-02",
-"isNew": false
-},
 {
 "title": "Hardware Design Engineer, AI for Chip Design",
 "company": "OpenAI",
@@ -76,7 +75,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-inference-performance-engineer": {
 "companies": [
@@ -111,7 +110,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-platform-engineer": {
 "companies": [
@@ -156,7 +155,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-product-manager": {
 "companies": [
@@ -218,7 +217,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-research-engineer": {
 "companies": [
@@ -253,7 +252,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-security-engineer": {
 "companies": [
@@ -298,7 +297,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-solutions-engineer": {
 "companies": [
@@ -324,13 +323,22 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-support-engineer": {
 "companies": [
 "OpenAI"
 ],
 "jobs": [
+{
+"title": "Support Delivery Lead",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/34fdab9b-0b07-44ae-a924-b700afdcde1d",
+"postedDate": "2026-12-07",
+"isNew": true
+},
 {
 "title": "Hardware Design Engineer, AI for Chip Design",
 "company": "OpenAI",
@@ -350,7 +358,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "technical-program-manager-ai-ml": {
 "companies": [
@@ -358,6 +366,15 @@
 "OpenAI"
 ],
 "jobs": [
+{
+"title": "Strategic Program Manager, Office of the CRO",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/417f06ec-a0fb-4041-a9f4-5f312155ef4c",
+"postedDate": "2026-12-07",
+"isNew": true
+},
 {
 "title": "Product Policy Manager, Technical Policy",
 "company": "Anthropic",
@@ -402,18 +419,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008",
 "postedDate": "2026-12-03",
 "isNew": false
-},
-{
-"title": "Public Sector Partnerships Program Manager",
-"company": "OpenAI",
-"location": "Washington, DC",
-"state": "DC",
-"url": "https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4",
-"postedDate": "2026-12-03",
-"isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "compliance-risk-ai-consultant": {
 "companies": [
@@ -439,13 +447,65 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
+},
+"core-ai-product-manager": {
+"companies": [
+"Qualtrics"
+],
+"jobs": [
+{
+"title": "Senior Product Marketing Manager - Education",
+"company": "Qualtrics",
+"location": "United States (Remote)",
+"state": "Remote",
+"url": "https://www.qualtrics.com/careers/us/en/job/8460721?gh_jid=8460721",
+"postedDate": "2026-12-07",
+"isNew": true
+},
+{
+"title": "Senior Product Marketing Manager - Hospitality",
+"company": "Qualtrics",
+"location": "United States (Remote)",
+"state": "Remote",
+"url": "https://www.qualtrics.com/careers/us/en/job/8444120?gh_jid=8444120",
+"postedDate": "2026-12-07",
+"isNew": true
+}
+],
+"asOf": "2026-12-08"
+},
+"customer-support-service-ai-consultant": {
+"companies": [
+"OpenAI"
+],
+"jobs": [
+{
+"title": "Support Delivery Lead",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/34fdab9b-0b07-44ae-a924-b700afdcde1d",
+"postedDate": "2026-12-07",
+"isNew": true
+}
+],
+"asOf": "2026-12-08"
 },
 "data-center-ai-infrastructure-engineer": {
 "companies": [
 "OpenAI"
 ],
 "jobs": [
+{
+"title": "Geotechnical Engineer, Data Center Development",
+"company": "OpenAI",
+"location": "US - Remote",
+"state": "Remote",
+"url": "https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9",
+"postedDate": "2026-12-07",
+"isNew": true
+},
 {
 "title": "Software Engineer, Safety Data Flywheel",
 "company": "OpenAI",
@@ -474,7 +534,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "data-scientist": {
 "companies": [
@@ -491,7 +551,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "devops-site-reliability-engineer": {
 "companies": [
@@ -508,7 +568,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "finance-ai-consultant": {
 "companies": [
@@ -516,16 +576,16 @@
 ],
 "jobs": [
 {
-"title": "Structured Finance, Sr Manager",
+"title": "Strategic Finance Lead, GTM",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/6e09394f-9915-43e2-a67a-bc4060aa0178",
-"postedDate": "2026-11-30",
-"isNew": false
+"url": "https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a",
+"postedDate": "2026-12-07",
+"isNew": true
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "forward-deployed-engineer": {
 "companies": [
@@ -560,7 +620,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "healthcare-ai-consultant": {
 "companies": [
@@ -577,7 +637,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "legal-ai-consultant": {
 "companies": [
@@ -594,7 +654,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "machine-learning-engineer": {
 "companies": [
@@ -611,13 +671,22 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "personal-executive-development": {
 "companies": [
 "OpenAI"
 ],
 "jobs": [
+{
+"title": "Geotechnical Engineer, Data Center Development",
+"company": "OpenAI",
+"location": "US - Remote",
+"state": "Remote",
+"url": "https://jobs.ashbyhq.com/openai/a10e9a97-90e5-4dc0-8c0e-17e1cfbeb6f9",
+"postedDate": "2026-12-07",
+"isNew": true
+},
 {
 "title": "B2B Partnerships, Business Development",
 "company": "OpenAI",
@@ -644,18 +713,9 @@
 "url": "https://jobs.ashbyhq.com/openai/ee68d519-f91d-452e-b0fd-65b325299a72",
 "postedDate": "2026-12-03",
 "isNew": false
-},
-{
-"title": "B2B Partnerships Lead, Business Development",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/c717b98e-5394-4ad1-ae3f-e036717ad9b5",
-"postedDate": "2026-11-30",
-"isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "product-marketing-manager": {
 "companies": [
@@ -717,7 +777,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "product-operations-manager": {
 "companies": [
@@ -770,13 +830,22 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "product-security-engineer": {
 "companies": [
 "Anthropic"
 ],
 "jobs": [
+{
+"title": "Product Engineer, Finetuning",
+"company": "Anthropic",
+"location": "New York City, NY; San Francisco, CA; Seattle, WA",
+"state": "NY",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5503755008",
+"postedDate": "2026-12-07",
+"isNew": true
+},
 {
 "title": "Offensive Hardware Security Engineer, Platform Security",
 "company": "Anthropic",
@@ -796,7 +865,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "quantitative-finance-fintech-engineer": {
 "companies": [
@@ -813,7 +882,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "responsible-ai-manager": {
 "companies": [
@@ -839,24 +908,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
-},
-"revenue-operations-manager": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "Creative Strategy and Operations Manager",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/bb214940-46ad-4441-9d8d-d8df894a6c49",
-"postedDate": "2026-12-03",
-"isNew": false
-}
-],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "sales-revenue-ai-consultant": {
 "companies": [
@@ -882,7 +934,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "sales-engineer-solutions-consultant": {
 "companies": [
@@ -908,7 +960,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "senior-leadership": {
 "companies": [
@@ -925,7 +977,24 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
+},
+"senior-manager": {
+"companies": [
+"OpenAI"
+],
+"jobs": [
+{
+"title": "Senior Manager, Financial Reporting",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/201224fb-6d5f-4e3a-b183-25931d5c776d",
+"postedDate": "2026-12-07",
+"isNew": true
+}
+],
+"asOf": "2026-12-08"
 },
 "senior-manager-machine-learning-engineering": {
 "companies": [
@@ -988,7 +1057,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "technical-manager": {
 "companies": [
@@ -1005,7 +1074,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-research-scientist-applied-scientist": {
 "companies": [
@@ -1058,7 +1127,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-experience-designer-agentic-ux-designer": {
 "companies": [
@@ -1084,7 +1153,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-hardware-accelerator-systems-engineer": {
 "companies": [
@@ -1119,7 +1188,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-agent-engineer-agentic-systems-engineer": {
 "companies": [
@@ -1181,7 +1250,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "it-support-specialist-it-technician": {
 "companies": [
@@ -1214,33 +1283,23 @@
 "url": "https://job-boards.greenhouse.io/axon/jobs/8221578003",
 "postedDate": "2026-12-01",
 "isNew": false
-},
-{
-"title": "Technical Software Support Engineer I",
-"company": "Axon",
-"location": "Scottsdale, Arizona, United States",
-"state": null,
-"url": "https://job-boards.greenhouse.io/axon/jobs/7822062003",
-"postedDate": "2026-11-30",
-"isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "business-operations-manager-strategy-operations": {
 "companies": [
-"OpenAI",
 "Stripe"
 ],
 "jobs": [
 {
-"title": "Creative Strategy and Operations Manager",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/bb214940-46ad-4441-9d8d-d8df894a6c49",
-"postedDate": "2026-12-03",
-"isNew": false
+"title": "Recruiting Business Operations Analyst",
+"company": "Stripe",
+"location": "US-Remote, Chicago, Atlanta",
+"state": "Remote",
+"url": "https://stripe.com/jobs/search?gh_jid=8404120",
+"postedDate": "2026-12-07",
+"isNew": true
 },
 {
 "title": "Product Operations Manager",
@@ -1250,18 +1309,9 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8435342",
 "postedDate": "2026-12-01",
 "isNew": false
-},
-{
-"title": "Strategy & Operations Partner, Business Recruiting",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/30f81604-869b-44f3-bc3a-93b38d5dcf55",
-"postedDate": "2026-11-30",
-"isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "enterprise-account-executive-ai-sales": {
 "companies": [
@@ -1324,7 +1374,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -1332,6 +1382,15 @@
 "OpenAI"
 ],
 "jobs": [
+{
+"title": "Strategic Program Manager, Office of the CRO",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/417f06ec-a0fb-4041-a9f4-5f312155ef4c",
+"postedDate": "2026-12-07",
+"isNew": true
+},
 {
 "title": "Manager, Strategic Account Executive, Semiconductors & High Tech",
 "company": "Anthropic",
@@ -1360,13 +1419,13 @@
 "isNew": false
 },
 {
-"title": "Data Scientist, Experimentation Partnerships",
+"title": "Strategic Finance Lead, GTM",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d3a2e1c6-05b1-4fb7-a644-8f77067a3f2b",
-"postedDate": "2026-12-04",
-"isNew": false
+"url": "https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a",
+"postedDate": "2026-12-07",
+"isNew": true
 },
 {
 "title": "Manager, Strategic Account Executive, Energy & Resources",
@@ -1376,24 +1435,25 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5501829008",
 "postedDate": "2026-12-04",
 "isNew": false
-},
-{
-"title": "Strategic Intelligence Analyst, Model Behavior and Alignment",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18",
-"postedDate": "2026-12-04",
-"isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "financial-controller-comptroller-cfo": {
 "companies": [
-"Anthropic"
+"Anthropic",
+"OpenAI"
 ],
 "jobs": [
+{
+"title": "Senior Manager, Financial Reporting",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/201224fb-6d5f-4e3a-b183-25931d5c776d",
+"postedDate": "2026-12-07",
+"isNew": true
+},
 {
 "title": "Senior Director,  Technical Accounting - Financial Instruments",
 "company": "Anthropic",
@@ -1404,7 +1464,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "crm-engineer-salesforce-revenue-systems-engineer": {
 "companies": [
@@ -1421,7 +1481,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "gtm-growth-engineer-revenue-ai-engineer": {
 "companies": [
@@ -1430,13 +1490,13 @@
 ],
 "jobs": [
 {
-"title": "Hardware Design Engineer, AI for Chip Design",
+"title": "Strategic Finance Lead, GTM",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443",
-"postedDate": "2026-12-04",
-"isNew": false
+"url": "https://jobs.ashbyhq.com/openai/484da208-177b-4625-a490-01beb68bf63a",
+"postedDate": "2026-12-07",
+"isNew": true
 },
 {
 "title": "Product Manager, GTM Agents",
@@ -1445,6 +1505,15 @@
 "state": "NY",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497327008",
 "postedDate": "2026-12-01",
+"isNew": false
+},
+{
+"title": "Hardware Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/5d258f2f-6031-477d-b49c-aabd9e4ca443",
+"postedDate": "2026-12-04",
 "isNew": false
 },
 {
@@ -1457,7 +1526,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "claude-ai-engineer-anthropic-platform-engineer": {
 "companies": [
@@ -1510,7 +1579,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "openai-ai-engineer-applied-ai-engineer": {
 "companies": [
@@ -1563,13 +1632,31 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "snowflake-cortex-ai-engineer-cortex-code-agents-engineer": {
 "companies": [
 "Snowflake"
 ],
 "jobs": [
+{
+"title": "Senior Software Engineer - Cortex Tools",
+"company": "Snowflake",
+"location": "US-CA-Menlo Park",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/snowflake/84a3407e-a18c-4c1c-bd74-8e57dbf71c8b",
+"postedDate": "2026-12-07",
+"isNew": true
+},
+{
+"title": "Software Engineer - Cortex Tools",
+"company": "Snowflake",
+"location": "US-CA-Menlo Park",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/snowflake/c777f6ca-09f5-477c-80d9-39d5e677de83",
+"postedDate": "2026-12-07",
+"isNew": true
+},
 {
 "title": "Staff Forward Deployed Engineer, Frontier Engineering - Applied AI",
 "company": "Snowflake",
@@ -1580,7 +1667,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "oracle-oci-ai-engineer-enterprise-ai-agent-engineer": {
 "companies": [
@@ -1615,7 +1702,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "full-stack-engineer": {
 "companies": [
@@ -1632,7 +1719,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ai-agent-developer": {
 "companies": [
@@ -1649,7 +1736,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "marketing-manager": {
 "companies": [
@@ -1675,7 +1762,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "conversational-ai-engineer": {
 "companies": [
@@ -1701,7 +1788,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "product-manager-agentic-commerce": {
 "companies": [
@@ -1727,7 +1814,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
@@ -1735,6 +1822,15 @@
 "OpenAI"
 ],
 "jobs": [
+{
+"title": "Strategic Program Manager, Office of the CRO",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/417f06ec-a0fb-4041-a9f4-5f312155ef4c",
+"postedDate": "2026-12-07",
+"isNew": true
+},
 {
 "title": "Product Policy Manager, Technical Policy",
 "company": "Anthropic",
@@ -1779,18 +1875,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5497737008",
 "postedDate": "2026-12-03",
 "isNew": false
-},
-{
-"title": "Public Sector Partnerships Program Manager",
-"company": "OpenAI",
-"location": "Washington, DC",
-"state": "DC",
-"url": "https://jobs.ashbyhq.com/openai/0ccaa00d-3255-4ec1-b29b-14a3d48f5fa4",
-"postedDate": "2026-12-03",
-"isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "monetization-manager": {
 "companies": [
@@ -1807,7 +1894,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 },
 "ad-tech-manager-advertising-technology-manager": {
 "companies": [
@@ -1842,6 +1929,6 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-06"
+"asOf": "2026-12-08"
 }
 }
