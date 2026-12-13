@@ -12,7 +12,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Area Lead, Data Center Security (Texas West)",
@@ -33,7 +33,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-inference-performance-engineer": {
 "companies": [
@@ -50,7 +50,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-platform-engineer": {
 "companies": [
@@ -67,7 +67,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-product-manager": {
 "companies": [
@@ -81,10 +81,10 @@
 "state": "WA",
 "url": "https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-research-engineer": {
 "companies": [
@@ -119,7 +119,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-security-engineer": {
 "companies": [
@@ -136,7 +136,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-support-engineer": {
 "companies": [
@@ -163,7 +163,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "technical-program-manager-ai-ml": {
 "companies": [
@@ -178,7 +178,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/4dbef746-0bbc-44b6-bf99-fca3cafb4bd7",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Program Manager, Corporate Accounting",
@@ -187,7 +187,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Community Engagement Program Manager, Data Centers",
@@ -226,7 +226,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "cloud-platform-engineer": {
 "companies": [
@@ -243,7 +243,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "core-ai-product-manager": {
 "companies": [
@@ -266,7 +266,7 @@
 "state": "Remote",
 "url": "https://www.qualtrics.com/careers/us/en/job/8477885?gh_jid=8477885",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Senior Product Marketing Manager, Technology & Telecommunications",
@@ -275,7 +275,7 @@
 "state": "Remote",
 "url": "https://www.qualtrics.com/careers/us/en/job/8477859?gh_jid=8477859",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
@@ -284,7 +284,7 @@
 "state": "Remote",
 "url": "https://www.qualtrics.com/careers/us/en/job/8477853?gh_jid=8477853",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Senior Product Marketing Manager, Retail",
@@ -293,7 +293,7 @@
 "state": "Remote",
 "url": "https://www.qualtrics.com/careers/us/en/job/8477844?gh_jid=8477844",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Senior Product Marketing Manager, Financial Services & Insurance",
@@ -305,7 +305,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "customer-support-service-ai-consultant": {
 "companies": [
@@ -322,7 +322,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "data-center-ai-infrastructure-engineer": {
 "companies": [
@@ -357,7 +357,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "developer-experience-engineer": {
 "companies": [
@@ -371,7 +371,7 @@
 "state": "CA",
 "url": "https://stripe.com/jobs/search?gh_jid=8474306",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Software Engineer, Terminal Developer Productivity",
@@ -383,7 +383,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "finance-ai-consultant": {
 "companies": [
@@ -409,7 +409,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "personal-executive-development": {
 "companies": [
@@ -435,7 +435,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "product-marketing-manager": {
 "companies": [
@@ -449,7 +449,7 @@
 "state": "WA",
 "url": "https://jobs.ashbyhq.com/openai/cbda9e12-7087-4829-aa4a-41c8550e9564",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Growth - Digital Marketing (Business)",
@@ -458,7 +458,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Marketing Coordinator, TBPN",
@@ -470,7 +470,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "product-operations-manager": {
 "companies": [
@@ -484,7 +484,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Manager, Compute Infrastructure Procurement Operations - Equipment Lease Administration",
@@ -503,18 +503,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504571008",
 "postedDate": "2026-12-07",
 "isNew": false
-},
-{
-"title": "Product Marketing Manager, Integrations and Partners for Claude Apps",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
-"postedDate": "2026-12-05",
-"isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "product-security-engineer": {
 "companies": [
@@ -541,7 +532,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "revenue-operations-manager": {
 "companies": [
@@ -577,7 +568,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "sales-revenue-ai-consultant": {
 "companies": [
@@ -594,7 +585,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "senior-manager": {
 "companies": [
@@ -611,7 +602,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "senior-manager-machine-learning-engineering": {
 "companies": [
@@ -625,7 +616,7 @@
 "state": "NY",
 "url": "https://jobs.ashbyhq.com/openai/1ebb467e-f9f9-40fd-8093-ae6572cbfb5f",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Engineering Manager, Infrastructure - Core Experimentation",
@@ -655,7 +646,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-research-scientist-applied-scientist": {
 "companies": [
@@ -717,7 +708,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "identity-access-management-engineer-identity-security-engineer": {
 "companies": [
@@ -731,10 +722,10 @@
 "state": null,
 "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469071",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-hardware-accelerator-systems-engineer": {
 "companies": [
@@ -748,7 +739,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Electrical Engineer, Power & Charging Systems",
@@ -760,7 +751,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-agent-engineer-agentic-systems-engineer": {
 "companies": [
@@ -774,7 +765,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Electrical Engineer, Power & Charging Systems",
@@ -786,7 +777,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-solution-developer": {
 "companies": [
@@ -800,7 +791,7 @@
 "state": "CA",
 "url": "https://stripe.com/jobs/search?gh_jid=8474306",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Software Engineer, Terminal Developer Productivity",
@@ -812,7 +803,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "business-operations-manager-strategy-operations": {
 "companies": [
@@ -857,7 +848,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "enterprise-account-executive-ai-sales": {
 "companies": [
@@ -920,7 +911,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -944,7 +935,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5507996008",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Manager, Strategic Enablement Leads",
@@ -983,7 +974,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "financial-controller-comptroller-cfo": {
 "companies": [
@@ -1000,7 +991,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "crm-engineer-salesforce-revenue-systems-engineer": {
 "companies": [
@@ -1015,7 +1006,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Hardware Systems Engineer, Signal Integrity",
@@ -1063,7 +1054,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "gtm-growth-engineer-revenue-ai-engineer": {
 "companies": [
@@ -1126,24 +1117,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
-},
-"claude-ai-engineer-anthropic-platform-engineer": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Product Marketing Manager, Integrations and Partners for Claude Apps",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5502425008",
-"postedDate": "2026-12-05",
-"isNew": false
-}
-],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "openai-ai-engineer-applied-ai-engineer": {
 "companies": [
@@ -1205,7 +1179,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "databricks-ai-engineer-agent-bricks-engineer": {
 "companies": [
@@ -1222,7 +1196,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "snowflake-cortex-ai-engineer-cortex-code-agents-engineer": {
 "companies": [
@@ -1266,7 +1240,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "ai-agent-developer": {
 "companies": [
@@ -1292,7 +1266,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "marketing-manager": {
 "companies": [
@@ -1306,7 +1280,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/079ba35a-b4fa-42a3-92bb-dc31de99d9e3",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Marketing Coordinator, TBPN",
@@ -1318,7 +1292,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "product-manager-agentic-commerce": {
 "companies": [
@@ -1335,7 +1309,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
@@ -1350,7 +1324,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/4dbef746-0bbc-44b6-bf99-fca3cafb4bd7",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Program Manager, Corporate Accounting",
@@ -1359,7 +1333,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508322008",
 "postedDate": "2026-12-11",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Community Engagement Program Manager, Data Centers",
@@ -1398,6 +1372,6 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-12"
+"asOf": "2026-12-13"
 }
 }
