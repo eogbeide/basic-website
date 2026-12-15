@@ -1,9 +1,20 @@
 [
   {
+    "slug": "senior-manager-machine-learning-engineering",
+    "name": "Senior Manager, Machine Learning Engineering",
+    "count": 6,
+    "newCount": 3,
+    "skills": [
+      "ML Systems / MLOps / Platform Enginee\u2026",
+      "Data Pipelines / Feature Stores / Ann\u2026",
+      "PyTorch / DDP / GPU Compute / Serving\u2026"
+    ]
+  },
+  {
     "slug": "strategic-partnerships-alliances-manager",
     "name": "Strategic Partnerships / Alliances Manager",
     "count": 6,
-    "newCount": 2,
+    "newCount": 3,
     "skills": [
       "Platform Strategy / Ecosystem Strateg\u2026",
       "Business Cases / Unit Economics / Par\u2026",
@@ -11,25 +22,14 @@
     ]
   },
   {
-    "slug": "technical-program-manager-ai-ml",
-    "name": "Technical Program Manager, AI/ML",
+    "slug": "enterprise-account-executive-ai-sales",
+    "name": "Enterprise Account Executive / AI Sales",
     "count": 6,
-    "newCount": 1,
+    "newCount": 2,
     "skills": [
-      "Models / data / training / inference\u2026",
-      "Program framing / functional requirem\u2026",
-      "Offline/online metrics / golden sets\u2026"
-    ]
-  },
-  {
-    "slug": "technical-program-manager-ai-inference",
-    "name": "Technical Program Manager, AI Inference",
-    "count": 6,
-    "newCount": 1,
-    "skills": [
-      "Prefill/decode / GPU memory / model s\u2026",
-      "Critical path / dependencies / RACI /\u2026",
-      "TTFT / ITL / throughput / GPU utiliza\u2026"
+      "Enterprise Sales / Customer Discovery\u2026",
+      "Product Marketing / Business Storytel\u2026",
+      "Enterprise GTM / Technical Sales / St\u2026"
     ]
   }
 ]
