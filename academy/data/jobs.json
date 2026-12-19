@@ -1,20 +1,57 @@
 {
 "ai-data-strategy-lead": {
 "companies": [
+"Anthropic",
 "OpenAI"
 ],
 "jobs": [
 {
-"title": "Compensation Strategy Lead, Total Rewards",
+"title": "Site Lead, Data Center Security Operations",
+"company": "Anthropic",
+"location": "Lubbock, Texas",
+"state": "TX",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
+"company": "OpenAI",
+"location": "US - Remote",
+"state": "Remote",
+"url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
+"company": "OpenAI",
+"location": "New York City",
+"state": "NY",
+"url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/285e9354-964d-4fb0-b186-43c13fa5f47a",
-"postedDate": "2026-12-11",
+"url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Founding Data Scientist Lead, Forward Deployed Engineering",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c",
+"postedDate": "2026-12-15",
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-engineer": {
 "companies": [
@@ -22,20 +59,11 @@
 ],
 "jobs": [
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -45,11 +73,29 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-evaluation-reliability-engineer": {
 "companies": [
@@ -63,23 +109,14 @@
 "state": "WA",
 "url": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -89,11 +126,29 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-inference-performance-engineer": {
 "companies": [
@@ -110,20 +165,11 @@
 "isNew": false
 },
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -133,11 +179,29 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-platform-engineer": {
 "companies": [
@@ -145,20 +209,11 @@
 ],
 "jobs": [
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -168,8 +223,26 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 },
 {
 "title": "Software Engineer, Model Serving Platform (Performance)",
@@ -181,7 +254,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-product-manager": {
 "companies": [
@@ -195,7 +268,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Program Manager, AI for Chip Design",
@@ -204,7 +277,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Senior Counsel, AI Product",
@@ -213,10 +286,10 @@
 "state": "DC",
 "url": "https://jobs.ashbyhq.com/openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-research-engineer": {
 "companies": [
@@ -224,20 +297,11 @@
 ],
 "jobs": [
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -247,8 +311,26 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 },
 {
 "title": "Research Program Manager, Research Security",
@@ -269,7 +351,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-security-engineer": {
 "companies": [
@@ -278,11 +360,38 @@
 ],
 "jobs": [
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "Staff+ Hypervisor Engineer, Security Labs",
+"company": "Anthropic",
+"location": "San Francisco, CA",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Staff+ Security Engineer, Public Sector",
+"company": "Anthropic",
+"location": "Washington, DC",
+"state": "DC",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "AI Support Engineer, Ads - San Francisco",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -293,43 +402,8 @@
 "state": "Remote",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Security Engineer - Threat Intel",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008",
-"postedDate": "2026-12-17",
-"isNew": true
-},
-{
-"title": "AI Support Engineer, Ads - San Francisco",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
-"isNew": true
-}
-],
-"asOf": "2026-12-18"
-},
-"ai-solutions-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
 {
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
@@ -337,14 +411,22 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
+}
+],
+"asOf": "2026-12-19"
 },
+"ai-solutions-engineer": {
+"companies": [
+"OpenAI"
+],
+"jobs": [
 {
-"title": "Principal Applied AI Engineer, ChatSRE",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
-"location": "Mountain View",
+"location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -354,8 +436,26 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 },
 {
 "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
@@ -364,7 +464,7 @@
 "state": "NY",
 "url": "https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco",
@@ -373,10 +473,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/bc226545-baad-4178-9896-8a5c2f4c30aa",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-support-engineer": {
 "companies": [
@@ -384,12 +484,39 @@
 ],
 "jobs": [
 {
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
 "title": "AI Support Engineer, Ads - San Francisco",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Strategy & Operations Programs, Support",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Technical Systems Program Manager, Support",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
+"postedDate": "2026-12-18",
 "isNew": true
 },
 {
@@ -399,7 +526,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Principal Applied AI Engineer, ChatSRE",
@@ -408,28 +535,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
 "postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
-"postedDate": "2026-12-16",
-"isNew": false
-},
-{
-"title": "Support Systems Architect",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b",
-"postedDate": "2026-12-14",
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "technical-program-manager-ai-ml": {
 "companies": [
@@ -444,15 +553,15 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
-"title": "Program Manager, Security GRC",
+"title": "Associate Applied AI, Rotational Program",
 "company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
+"location": "San Francisco, CA",
 "state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
-"postedDate": "2026-12-17",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+"postedDate": "2026-12-18",
 "isNew": true
 },
 {
@@ -461,6 +570,24 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Program Manager, Security GRC",
+"company": "Anthropic",
+"location": "San Francisco, CA | New York City, NY",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
+"postedDate": "2026-12-17",
+"isNew": false
+},
+{
+"title": "Technical Systems Program Manager, Support",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -472,27 +599,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008",
 "postedDate": "2026-12-16",
 "isNew": false
-},
-{
-"title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
-"postedDate": "2026-12-16",
-"isNew": false
-},
-{
-"title": "Scaled Enablement Program Manager",
-"company": "Anthropic",
-"location": "San Francisco, CA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
-"postedDate": "2026-12-15",
-"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "analytics-engineer": {
 "companies": [
@@ -509,7 +618,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "cloud-platform-engineer": {
 "companies": [
@@ -526,7 +635,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "core-ai-product-manager": {
 "companies": [
@@ -541,45 +650,9 @@
 "url": "https://www.qualtrics.com/careers/us/en/job/8487662?gh_jid=8487662",
 "postedDate": "2026-12-15",
 "isNew": false
-},
-{
-"title": "Senior Product Marketing Manager, Life Sciences",
-"company": "Qualtrics",
-"location": "United States (Remote)",
-"state": "Remote",
-"url": "https://www.qualtrics.com/careers/us/en/job/8477885?gh_jid=8477885",
-"postedDate": "2026-12-11",
-"isNew": false
-},
-{
-"title": "Senior Product Marketing Manager, Technology & Telecommunications",
-"company": "Qualtrics",
-"location": "United States (Remote)",
-"state": "Remote",
-"url": "https://www.qualtrics.com/careers/us/en/job/8477859?gh_jid=8477859",
-"postedDate": "2026-12-11",
-"isNew": false
-},
-{
-"title": "Senior Product Marketing Manager, Sports, Media & Entertainment",
-"company": "Qualtrics",
-"location": "United States (Remote)",
-"state": "Remote",
-"url": "https://www.qualtrics.com/careers/us/en/job/8477853?gh_jid=8477853",
-"postedDate": "2026-12-11",
-"isNew": false
-},
-{
-"title": "Senior Product Marketing Manager, Retail",
-"company": "Qualtrics",
-"location": "United States (Remote)",
-"state": "Remote",
-"url": "https://www.qualtrics.com/careers/us/en/job/8477844?gh_jid=8477844",
-"postedDate": "2026-12-11",
-"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "customer-support-service-ai-consultant": {
 "companies": [
@@ -587,12 +660,39 @@
 ],
 "jobs": [
 {
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
 "title": "AI Support Engineer, Ads - San Francisco",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Strategy & Operations Programs, Support",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Technical Systems Program Manager, Support",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
+"postedDate": "2026-12-18",
 "isNew": true
 },
 {
@@ -614,7 +714,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "data-center-ai-infrastructure-engineer": {
 "companies": [
@@ -628,23 +728,14 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -654,8 +745,26 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 },
 {
 "title": "Infrastructure Partnership Delivery Lead",
@@ -665,18 +774,26 @@
 "url": "https://jobs.ashbyhq.com/openai/176b9de4-a5cf-4655-987c-872da1f5fe57",
 "postedDate": "2026-12-15",
 "isNew": false
+}
+],
+"asOf": "2026-12-19"
 },
+"data-governance-lead": {
+"companies": [
+"OpenAI"
+],
+"jobs": [
 {
-"title": "Data Engineer, Capacity Analysis & Tooling",
+"title": "Founding Data Scientist Lead, Forward Deployed Engineering",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a",
+"url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c",
 "postedDate": "2026-12-15",
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "data-scientist": {
 "companies": [
@@ -693,7 +810,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "developer-experience-engineer": {
 "companies": [
@@ -711,15 +828,6 @@
 "isNew": false
 },
 {
-"title": "Staff Software Engineer, Terminal Developer Productivity",
-"company": "Stripe",
-"location": "San Francisco, Seattle",
-"state": "CA",
-"url": "https://stripe.com/jobs/search?gh_jid=8474306",
-"postedDate": "2026-12-11",
-"isNew": false
-},
-{
 "title": "OpenRouter Developer Product Marketing Manager",
 "company": "Stripe",
 "location": "SF, NYC, Seattle, Remote",
@@ -729,7 +837,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "devops-site-reliability-engineer": {
 "companies": [
@@ -743,10 +851,10 @@
 "state": "WA",
 "url": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "forward-deployed-engineer": {
 "companies": [
@@ -772,7 +880,7 @@
 "isNew": false
 },
 {
-"title": "Data Scientist, Forward Deployed Engineering",
+"title": "Founding Data Scientist Lead, Forward Deployed Engineering",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
@@ -787,10 +895,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e86c5c00-30b7-4f96-a757-bf85629902b9",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "growth-product-manager": {
 "companies": [
@@ -807,7 +915,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "healthcare-ai-consultant": {
 "companies": [
@@ -824,7 +932,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "legal-ai-consultant": {
 "companies": [
@@ -859,7 +967,24 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
+},
+"machine-learning-engineer": {
+"companies": [
+"OpenAI"
+],
+"jobs": [
+{
+"title": "Machine Learning Engineer, Growth",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
+"postedDate": "2026-12-18",
+"isNew": true
+}
+],
+"asOf": "2026-12-19"
 },
 "personal-executive-development": {
 "companies": [
@@ -867,16 +992,25 @@
 ],
 "jobs": [
 {
+"title": "Executive Recruiter, AMER",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee",
+"postedDate": "2026-12-19",
+"isNew": true
+},
+{
 "title": "Partner Sales and Development Manager",
 "company": "OpenAI",
 "location": "US - Remote",
 "state": "Remote",
 "url": "https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "product-designer": {
 "companies": [
@@ -890,10 +1024,10 @@
 "state": null,
 "url": "https://stripe.com/jobs/search?gh_jid=8485545",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "product-operations-manager": {
 "companies": [
@@ -907,7 +1041,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Product Policy Manager, Customer Engagement",
@@ -926,18 +1060,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510744008",
 "postedDate": "2026-12-14",
 "isNew": false
-},
-{
-"title": "Product Manager, Compute",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5504455008",
-"postedDate": "2026-12-11",
-"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "product-security-engineer": {
 "companies": [
@@ -945,13 +1070,31 @@
 ],
 "jobs": [
 {
+"title": "Staff+ Hypervisor Engineer, Security Labs",
+"company": "Anthropic",
+"location": "San Francisco, CA",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Staff+ Security Engineer, Public Sector",
+"company": "Anthropic",
+"location": "Washington, DC",
+"state": "DC",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
 "title": "OT Security Engineer, Physical Security and Building Systems",
 "company": "Anthropic",
 "location": "Remote-Friendly (Travel Required), United States",
 "state": "Remote",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Security Engineer - Threat Intel",
@@ -960,10 +1103,10 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513924008",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "quantitative-finance-fintech-engineer": {
 "companies": [
@@ -977,7 +1120,7 @@
 "state": "CA",
 "url": "https://stripe.com/jobs/search?gh_jid=8325189",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Finance & Strategy Intern",
@@ -986,7 +1129,7 @@
 "state": "NY",
 "url": "https://stripe.com/jobs/search?gh_jid=8496305",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Finance & Strategy Analyst, Crypto",
@@ -998,7 +1141,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "responsible-ai-manager": {
 "companies": [
@@ -1012,7 +1155,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Program Manager, AI for Chip Design",
@@ -1021,10 +1164,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "revenue-operations-manager": {
 "companies": [
@@ -1039,7 +1182,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5491596008",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
@@ -1060,7 +1203,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "sales-revenue-ai-consultant": {
 "companies": [
@@ -1074,10 +1217,10 @@
 "state": "Remote",
 "url": "https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "sales-engineer-solutions-consultant": {
 "companies": [
@@ -1091,7 +1234,7 @@
 "state": "NY",
 "url": "https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking) - San Francisco",
@@ -1100,7 +1243,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/bc226545-baad-4178-9896-8a5c2f4c30aa",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Partner Sales and Development Manager",
@@ -1109,10 +1252,10 @@
 "state": "Remote",
 "url": "https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "senior-manager-machine-learning-engineering": {
 "companies": [
@@ -1121,13 +1264,13 @@
 ],
 "jobs": [
 {
-"title": "Engineering Manager, People Innovation Labs",
+"title": "Machine Learning Engineer, Growth",
 "company": "OpenAI",
-"location": "New York City",
-"state": "NY",
-"url": "https://jobs.ashbyhq.com/openai/1ebb467e-f9f9-40fd-8093-ae6572cbfb5f",
-"postedDate": "2026-12-11",
-"isNew": false
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
+"postedDate": "2026-12-18",
+"isNew": true
 },
 {
 "title": "Senior Customer Success Manager (AeroParker)",
@@ -1145,7 +1288,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e2eb2fe4-dcd3-4897-9d02-53c0b71aa54a",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Senior Customer Success Manager (AeroParker)",
@@ -1157,7 +1300,7 @@
 "isNew": false
 },
 {
-"title": "Data Scientist, Forward Deployed Engineering",
+"title": "Founding Data Scientist Lead, Forward Deployed Engineering",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
@@ -1175,7 +1318,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-research-scientist-applied-scientist": {
 "companies": [
@@ -1183,13 +1326,40 @@
 ],
 "jobs": [
 {
+"title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
+"company": "OpenAI",
+"location": "US - Remote",
+"state": "Remote",
+"url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
+"company": "OpenAI",
+"location": "New York City",
+"state": "NY",
+"url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
 "title": "Principal Applied AI Engineer, ChatSRE",
 "company": "OpenAI",
 "location": "Mountain View",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Applied AI Architect, Cyber Healthcare",
@@ -1208,53 +1378,26 @@
 "url": "https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca",
 "postedDate": "2026-12-16",
 "isNew": false
-},
-{
-"title": "Data Scientist, Forward Deployed Engineering",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/795dbbc9-998d-4c9e-885a-5598553a186c",
-"postedDate": "2026-12-15",
-"isNew": false
-},
-{
-"title": "Research Program Manager, Research Security",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/022e1807-d356-43ec-9a8e-5d569cd74ae7",
-"postedDate": "2026-12-15",
-"isNew": false
-},
-{
-"title": "Technical Sourcer, Research",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/fdf2201f-e2ad-4b4a-9da4-776f64b4fa62",
-"postedDate": "2026-12-15",
-"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
-"identity-access-management-engineer-identity-security-engineer": {
+"ai-experience-designer-agentic-ux-designer": {
 "companies": [
-"Okta"
+"OpenAI"
 ],
 "jobs": [
 {
-"title": "Principal Security Software Engineer, AI",
-"company": "Okta",
-"location": "San Francisco, CA, United States",
-"state": null,
-"url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8469071",
-"postedDate": "2026-12-11",
-"isNew": false
+"title": "Content Designer",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83",
+"postedDate": "2026-12-18",
+"isNew": true
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-hardware-accelerator-systems-engineer": {
 "companies": [
@@ -1262,20 +1405,11 @@
 ],
 "jobs": [
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -1285,8 +1419,26 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 },
 {
 "title": "Software Engineer, Distributed Systems Reliability",
@@ -1295,7 +1447,7 @@
 "state": "WA",
 "url": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
@@ -1305,18 +1457,9 @@
 "url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
 "postedDate": "2026-12-16",
 "isNew": false
-},
-{
-"title": "Software Engineer, Workplace Systems",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
-"postedDate": "2026-12-11",
-"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-agent-engineer-agentic-systems-engineer": {
 "companies": [
@@ -1324,20 +1467,11 @@
 ],
 "jobs": [
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -1347,8 +1481,26 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 },
 {
 "title": "Software Engineer, Distributed Systems Reliability",
@@ -1357,19 +1509,10 @@
 "state": "WA",
 "url": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23",
 "postedDate": "2026-12-17",
-"isNew": true
-},
-{
-"title": "Software Engineer, Workplace Systems",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
-"postedDate": "2026-12-11",
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "it-support-specialist-it-technician": {
 "companies": [
@@ -1377,13 +1520,22 @@
 ],
 "jobs": [
 {
+"title": "Manager, Technical Support",
+"company": "Axon",
+"location": "Boston, Massachusetts, United States",
+"state": null,
+"url": "https://job-boards.greenhouse.io/axon/jobs/8229988003",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
 "title": "Automation Technician IV (Onsite)",
 "company": "Axon",
 "location": "Mesa, Arizona, United States",
 "state": null,
 "url": "https://job-boards.greenhouse.io/axon/jobs/8234624003",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Engineering Technician (Dedrone)",
@@ -1395,7 +1547,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-solution-developer": {
 "companies": [
@@ -1410,18 +1562,9 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8445145",
 "postedDate": "2026-12-14",
 "isNew": false
-},
-{
-"title": "Staff Software Engineer, Terminal Developer Productivity",
-"company": "Stripe",
-"location": "San Francisco, Seattle",
-"state": "CA",
-"url": "https://stripe.com/jobs/search?gh_jid=8474306",
-"postedDate": "2026-12-11",
-"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "business-operations-manager-strategy-operations": {
 "companies": [
@@ -1439,13 +1582,22 @@
 "isNew": false
 },
 {
+"title": "Strategy & Operations Programs, Support",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
 "title": "Forward Deployment Strategy & Operations",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e86c5c00-30b7-4f96-a757-bf85629902b9",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
@@ -1466,7 +1618,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "enterprise-account-executive-ai-sales": {
 "companies": [
@@ -1484,12 +1636,12 @@
 "isNew": false
 },
 {
-"title": "Partner Sales and Development Manager",
+"title": "Executive Recruiter, AMER",
 "company": "OpenAI",
-"location": "US - Remote",
-"state": "Remote",
-"url": "https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0",
-"postedDate": "2026-12-17",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee",
+"postedDate": "2026-12-19",
 "isNew": true
 },
 {
@@ -1502,6 +1654,15 @@
 "isNew": false
 },
 {
+"title": "Partner Sales and Development Manager",
+"company": "OpenAI",
+"location": "US - Remote",
+"state": "Remote",
+"url": "https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0",
+"postedDate": "2026-12-17",
+"isNew": false
+},
+{
 "title": "Account Director, SMB",
 "company": "OpenAI",
 "location": "San Francisco",
@@ -1511,7 +1672,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -1526,7 +1687,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/97295baa-ca7e-4650-bffb-cf18bd74b9a8",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Strategic Operations Manager",
@@ -1544,7 +1705,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2b03dcd0-e75e-4212-ab2e-f00e024049af",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Manager, Strategic Account Executive, Tech",
@@ -1565,16 +1726,33 @@
 "isNew": false
 },
 {
-"title": "Strategic Business Development Lead, Cyber",
+"title": "Applied AI Architect, Cyber Partnerships",
 "company": "Anthropic",
-"location": "New York City, NY; San Francisco, CA; Seattle, WA",
-"state": "NY",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510787008",
-"postedDate": "2026-12-14",
-"isNew": false
+"location": "San Francisco, CA | New York City, NY",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008",
+"postedDate": "2026-12-18",
+"isNew": true
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
+},
+"financial-controller-comptroller-cfo": {
+"companies": [
+"Anthropic"
+],
+"jobs": [
+{
+"title": "Financial Controls & Governance, Corporate Controllership",
+"company": "Anthropic",
+"location": "San Francisco, CA; Seattle, WA",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008",
+"postedDate": "2026-12-18",
+"isNew": true
+}
+],
+"asOf": "2026-12-19"
 },
 "crm-engineer-salesforce-revenue-systems-engineer": {
 "companies": [
@@ -1589,7 +1767,7 @@
 "state": "Remote",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
 "postedDate": "2026-12-17",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Software Engineer, Distributed Systems Reliability",
@@ -1598,19 +1776,10 @@
 "state": "WA",
 "url": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23",
 "postedDate": "2026-12-17",
-"isNew": true
-},
-{
-"title": "Software Engineer, Workplace Systems",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/5b9d3824-12a3-4574-9d85-932b690ad43f",
-"postedDate": "2026-12-11",
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "gtm-growth-engineer-revenue-ai-engineer": {
 "companies": [
@@ -1619,11 +1788,11 @@
 ],
 "jobs": [
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "Machine Learning Engineer, Growth",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -1637,11 +1806,11 @@
 "isNew": false
 },
 {
-"title": "Principal Applied AI Engineer, ChatSRE",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
-"location": "Mountain View",
+"location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -1651,29 +1820,29 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
 },
 {
-"title": "GTM Pricing Lead",
+"title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/21e96eef-7e01-4e5a-a463-8717f353034c",
-"postedDate": "2026-12-15",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
 "isNew": false
 },
 {
-"title": "GTM Strategy & Operations, Technical Success (AAA)",
+"title": "Principal Applied AI Engineer, ChatSRE",
 "company": "OpenAI",
-"location": "San Francisco",
+"location": "Mountain View",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/a2321d29-953b-4246-bdf3-f1e4168aa338",
-"postedDate": "2026-12-15",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "openai-ai-engineer-applied-ai-engineer": {
 "companies": [
@@ -1687,6 +1856,33 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
 "postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
+"company": "OpenAI",
+"location": "US - Remote",
+"state": "Remote",
+"url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
+"company": "OpenAI",
+"location": "New York City",
+"state": "NY",
+"url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
+"postedDate": "2026-12-18",
+"isNew": true
+},
+{
+"title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
+"postedDate": "2026-12-18",
 "isNew": true
 },
 {
@@ -1699,25 +1895,16 @@
 "isNew": false
 },
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "AI Support Engineer, Ads - San Francisco",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
 "isNew": true
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "databricks-ai-engineer-agent-bricks-engineer": {
 "companies": [
@@ -1734,7 +1921,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "oracle-oci-ai-engineer-enterprise-ai-agent-engineer": {
 "companies": [
@@ -1742,20 +1929,11 @@
 ],
 "jobs": [
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -1765,11 +1943,29 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "palantir-forward-deployed-ai-engineer-aip-engineer": {
 "companies": [
@@ -1786,7 +1982,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "full-stack-engineer": {
 "companies": [
@@ -1800,10 +1996,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/ee38846e-d933-4711-a406-892c3872833e",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "ai-agent-developer": {
 "companies": [
@@ -1820,7 +2016,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "conversational-ai-engineer": {
 "companies": [
@@ -1828,20 +2024,11 @@
 ],
 "jobs": [
 {
-"title": "Analog Design Engineer, AI for Chip Design",
+"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
-"postedDate": "2026-12-18",
-"isNew": true
-},
-{
-"title": "Principal Applied AI Engineer, ChatSRE",
-"company": "OpenAI",
-"location": "Mountain View",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -1851,11 +2038,29 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
-"postedDate": "2026-12-17",
+"postedDate": "2026-12-18",
 "isNew": true
+},
+{
+"title": "Analog Design Engineer, AI for Chip Design",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/d40e865d-d400-4ff6-a0d1-4b621689723a",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Principal Applied AI Engineer, ChatSRE",
+"company": "OpenAI",
+"location": "Mountain View",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e9a498f6-957c-4a46-921f-da7353baeef1",
+"postedDate": "2026-12-18",
+"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "product-manager-agentic-commerce": {
 "companies": [
@@ -1890,7 +2095,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
@@ -1905,15 +2110,15 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/a433a2d5-dda5-434f-aae2-4675a90a0d3f",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
-"title": "Program Manager, Security GRC",
+"title": "Associate Applied AI, Rotational Program",
 "company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
+"location": "San Francisco, CA",
 "state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
-"postedDate": "2026-12-17",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+"postedDate": "2026-12-18",
 "isNew": true
 },
 {
@@ -1922,6 +2127,24 @@
 "location": "San Francisco",
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec",
+"postedDate": "2026-12-18",
+"isNew": false
+},
+{
+"title": "Program Manager, Security GRC",
+"company": "Anthropic",
+"location": "San Francisco, CA | New York City, NY",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513317008",
+"postedDate": "2026-12-17",
+"isNew": false
+},
+{
+"title": "Technical Systems Program Manager, Support",
+"company": "OpenAI",
+"location": "San Francisco",
+"state": "CA",
+"url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
 "postedDate": "2026-12-18",
 "isNew": true
 },
@@ -1933,26 +2156,8 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008",
 "postedDate": "2026-12-16",
 "isNew": false
-},
-{
-"title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/1e45143e-df24-470c-b3e7-68b7da5330b0",
-"postedDate": "2026-12-16",
-"isNew": false
-},
-{
-"title": "Scaled Enablement Program Manager",
-"company": "Anthropic",
-"location": "San Francisco, CA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5511483008",
-"postedDate": "2026-12-15",
-"isNew": false
 }
 ],
-"asOf": "2026-12-18"
+"asOf": "2026-12-19"
 }
 }
