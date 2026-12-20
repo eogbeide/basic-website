@@ -12,7 +12,7 @@
 "state": "TX",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
@@ -21,7 +21,7 @@
 "state": "Remote",
 "url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
@@ -30,7 +30,7 @@
 "state": "NY",
 "url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
@@ -39,7 +39,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Founding Data Scientist Lead, Forward Deployed Engineering",
@@ -51,7 +51,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-engineer": {
 "companies": [
@@ -65,7 +65,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -74,7 +74,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -95,7 +95,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-evaluation-reliability-engineer": {
 "companies": [
@@ -118,7 +118,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -127,7 +127,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -148,7 +148,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-inference-performance-engineer": {
 "companies": [
@@ -171,7 +171,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -180,7 +180,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -201,7 +201,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-platform-engineer": {
 "companies": [
@@ -215,7 +215,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -224,7 +224,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -254,7 +254,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-product-manager": {
 "companies": [
@@ -289,7 +289,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-research-engineer": {
 "companies": [
@@ -303,7 +303,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -312,7 +312,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -351,7 +351,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-security-engineer": {
 "companies": [
@@ -366,7 +366,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
@@ -375,7 +375,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Staff+ Security Engineer, Public Sector",
@@ -384,7 +384,7 @@
 "state": "DC",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -393,7 +393,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "OT Security Engineer, Physical Security and Building Systems",
@@ -414,7 +414,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-solutions-engineer": {
 "companies": [
@@ -428,7 +428,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -437,7 +437,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -476,7 +476,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-support-engineer": {
 "companies": [
@@ -490,7 +490,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -499,7 +499,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Strategy & Operations Programs, Support",
@@ -508,7 +508,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Systems Program Manager, Support",
@@ -517,7 +517,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -538,7 +538,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "technical-program-manager-ai-ml": {
 "companies": [
@@ -562,7 +562,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Program Manager, AI for Chip Design",
@@ -589,7 +589,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Policy Development, Technical AI Governance",
@@ -601,7 +601,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "analytics-engineer": {
 "companies": [
@@ -618,7 +618,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "cloud-platform-engineer": {
 "companies": [
@@ -635,7 +635,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "core-ai-product-manager": {
 "companies": [
@@ -652,7 +652,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "customer-support-service-ai-consultant": {
 "companies": [
@@ -666,7 +666,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -675,7 +675,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Strategy & Operations Programs, Support",
@@ -684,7 +684,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Systems Program Manager, Support",
@@ -693,7 +693,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Program Manager, Hardware NPI Lab Operations & Support",
@@ -714,7 +714,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "data-center-ai-infrastructure-engineer": {
 "companies": [
@@ -737,7 +737,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -746,7 +746,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -776,7 +776,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "data-governance-lead": {
 "companies": [
@@ -793,7 +793,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "data-scientist": {
 "companies": [
@@ -810,7 +810,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "developer-experience-engineer": {
 "companies": [
@@ -837,7 +837,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "devops-site-reliability-engineer": {
 "companies": [
@@ -854,7 +854,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "forward-deployed-engineer": {
 "companies": [
@@ -898,7 +898,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "growth-product-manager": {
 "companies": [
@@ -915,7 +915,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "healthcare-ai-consultant": {
 "companies": [
@@ -932,7 +932,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "legal-ai-consultant": {
 "companies": [
@@ -967,7 +967,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "machine-learning-engineer": {
 "companies": [
@@ -981,10 +981,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "personal-executive-development": {
 "companies": [
@@ -998,7 +998,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee",
 "postedDate": "2026-12-19",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Partner Sales and Development Manager",
@@ -1010,7 +1010,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "product-designer": {
 "companies": [
@@ -1027,7 +1027,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "product-operations-manager": {
 "companies": [
@@ -1062,7 +1062,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "product-security-engineer": {
 "companies": [
@@ -1076,7 +1076,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Staff+ Security Engineer, Public Sector",
@@ -1085,7 +1085,7 @@
 "state": "DC",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "OT Security Engineer, Physical Security and Building Systems",
@@ -1106,7 +1106,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "quantitative-finance-fintech-engineer": {
 "companies": [
@@ -1141,7 +1141,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "responsible-ai-manager": {
 "companies": [
@@ -1167,7 +1167,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "revenue-operations-manager": {
 "companies": [
@@ -1203,7 +1203,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "sales-revenue-ai-consultant": {
 "companies": [
@@ -1220,7 +1220,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "sales-engineer-solutions-consultant": {
 "companies": [
@@ -1255,7 +1255,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "senior-manager-machine-learning-engineering": {
 "companies": [
@@ -1270,7 +1270,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Senior Customer Success Manager (AeroParker)",
@@ -1318,7 +1318,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-research-scientist-applied-scientist": {
 "companies": [
@@ -1332,7 +1332,7 @@
 "state": "Remote",
 "url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
@@ -1341,7 +1341,7 @@
 "state": "NY",
 "url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
@@ -1350,7 +1350,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Principal Applied AI Engineer, ChatSRE",
@@ -1380,7 +1380,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-experience-designer-agentic-ux-designer": {
 "companies": [
@@ -1394,10 +1394,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/3942de32-739a-409a-841c-828af04bad83",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-hardware-accelerator-systems-engineer": {
 "companies": [
@@ -1411,7 +1411,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -1420,7 +1420,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -1459,7 +1459,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-agent-engineer-agentic-systems-engineer": {
 "companies": [
@@ -1473,7 +1473,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -1482,7 +1482,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -1512,7 +1512,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "it-support-specialist-it-technician": {
 "companies": [
@@ -1526,7 +1526,7 @@
 "state": null,
 "url": "https://job-boards.greenhouse.io/axon/jobs/8229988003",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Automation Technician IV (Onsite)",
@@ -1547,7 +1547,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-solution-developer": {
 "companies": [
@@ -1564,7 +1564,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "business-operations-manager-strategy-operations": {
 "companies": [
@@ -1588,7 +1588,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Forward Deployment Strategy & Operations",
@@ -1618,7 +1618,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "enterprise-account-executive-ai-sales": {
 "companies": [
@@ -1642,7 +1642,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee",
 "postedDate": "2026-12-19",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Manager, Strategic Account Executive, Tech",
@@ -1672,7 +1672,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -1717,25 +1717,25 @@
 "isNew": false
 },
 {
-"title": "Business Lead, Payer Partnerships",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/841c2eff-bd6b-482f-bc1a-8a0780b26901",
-"postedDate": "2026-12-16",
-"isNew": false
-},
-{
 "title": "Applied AI Architect, Cyber Partnerships",
 "company": "Anthropic",
 "location": "San Francisco, CA | New York City, NY",
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
+},
+{
+"title": "Strategic Business Development Lead, Cyber",
+"company": "Anthropic",
+"location": "New York City, NY; San Francisco, CA; Seattle, WA",
+"state": "NY",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5510787008",
+"postedDate": "2026-12-14",
+"isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "financial-controller-comptroller-cfo": {
 "companies": [
@@ -1749,10 +1749,10 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "crm-engineer-salesforce-revenue-systems-engineer": {
 "companies": [
@@ -1761,13 +1761,13 @@
 ],
 "jobs": [
 {
-"title": "OT Security Engineer, Physical Security and Building Systems",
+"title": "Finance Systems Integration Engineer",
 "company": "Anthropic",
-"location": "Remote-Friendly (Travel Required), United States",
-"state": "Remote",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
-"postedDate": "2026-12-17",
-"isNew": false
+"location": "San Francisco, CA",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
+"postedDate": "2026-12-19",
+"isNew": true
 },
 {
 "title": "Software Engineer, Distributed Systems Reliability",
@@ -1777,9 +1777,18 @@
 "url": "https://jobs.ashbyhq.com/openai/3403e819-6b6b-4127-abf2-027d28dcee23",
 "postedDate": "2026-12-17",
 "isNew": false
+},
+{
+"title": "OT Security Engineer, Physical Security and Building Systems",
+"company": "Anthropic",
+"location": "Remote-Friendly (Travel Required), United States",
+"state": "Remote",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513121008",
+"postedDate": "2026-12-17",
+"isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "gtm-growth-engineer-revenue-ai-engineer": {
 "companies": [
@@ -1794,7 +1803,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "GTM Strategy & Ops, Frontier - Market Intelligence",
@@ -1812,7 +1821,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -1821,7 +1830,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -1842,7 +1851,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "openai-ai-engineer-applied-ai-engineer": {
 "companies": [
@@ -1865,7 +1874,7 @@
 "state": "Remote",
 "url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
@@ -1874,7 +1883,7 @@
 "state": "NY",
 "url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
@@ -1883,7 +1892,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Applied AI Architect, Cyber Healthcare",
@@ -1901,10 +1910,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "databricks-ai-engineer-agent-bricks-engineer": {
 "companies": [
@@ -1921,7 +1930,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "oracle-oci-ai-engineer-enterprise-ai-agent-engineer": {
 "companies": [
@@ -1935,7 +1944,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -1944,7 +1953,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -1965,7 +1974,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "palantir-forward-deployed-ai-engineer-aip-engineer": {
 "companies": [
@@ -1982,7 +1991,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "full-stack-engineer": {
 "companies": [
@@ -1999,7 +2008,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "ai-agent-developer": {
 "companies": [
@@ -2016,7 +2025,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "conversational-ai-engineer": {
 "companies": [
@@ -2030,7 +2039,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "AI Support Engineer, Ads - San Francisco",
@@ -2039,7 +2048,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/9a625bed-2432-43c2-a31e-05e862633819",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -2060,7 +2069,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "product-manager-agentic-commerce": {
 "companies": [
@@ -2095,7 +2104,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
@@ -2119,7 +2128,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Technical Program Manager, AI for Chip Design",
@@ -2146,7 +2155,7 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
 "postedDate": "2026-12-18",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Policy Development, Technical AI Governance",
@@ -2158,6 +2167,6 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-19"
+"asOf": "2026-12-20"
 }
 }
