@@ -1,117 +1,4 @@
 {
-"ai-data-strategy-lead": {
-"companies": [
-"Anthropic",
-"OpenAI"
-],
-"jobs": [
-{
-"title": "Site Lead, Data Center Security Operations",
-"company": "Anthropic",
-"location": "Lubbock, Texas",
-"state": "TX",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
-"company": "OpenAI",
-"location": "US - Remote",
-"state": "Remote",
-"url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
-"company": "OpenAI",
-"location": "New York City",
-"state": "NY",
-"url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
-"ai-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
-"ai-evaluation-reliability-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
-"ai-inference-performance-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
-"ai-platform-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
 "ai-research-engineer": {
 "companies": [
 "OpenAI"
@@ -125,23 +12,13 @@
 "url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
 "postedDate": "2026-12-22",
 "isNew": false
-},
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ai-security-engineer": {
 "companies": [
-"Anthropic",
-"OpenAI"
+"Anthropic"
 ],
 "jobs": [
 {
@@ -152,69 +29,15 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
 "postedDate": "2026-12-21",
 "isNew": false
-},
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Staff+ Hypervisor Engineer, Security Labs",
-"company": "Anthropic",
-"location": "San Francisco, CA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Staff+ Security Engineer, Public Sector",
-"company": "Anthropic",
-"location": "Washington, DC",
-"state": "DC",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008",
-"postedDate": "2026-12-18",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
-},
-"ai-solutions-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ai-support-engineer": {
 "companies": [
-"Anthropic",
-"OpenAI"
+"Anthropic"
 ],
 "jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-},
 {
 "title": "Product Support Specialist",
 "company": "Anthropic",
@@ -223,27 +46,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515416008",
 "postedDate": "2026-12-21",
 "isNew": false
-},
-{
-"title": "Strategy & Operations Programs, Support",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Technical Systems Program Manager, Support",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
-"postedDate": "2026-12-18",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "technical-program-manager-ai-ml": {
 "companies": [
@@ -252,12 +57,21 @@
 ],
 "jobs": [
 {
-"title": "Technical Systems Program Manager, Support",
+"title": "Legal Program Manager, AI Model Development",
+"company": "Anthropic",
+"location": "San Francisco, CA | New York City, NY",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
+"postedDate": "2026-12-26",
+"isNew": true
+},
+{
+"title": "Research Program Manager & Partnerships, RL Capabilities",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
-"postedDate": "2026-12-18",
+"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
+"postedDate": "2026-12-22",
 "isNew": false
 },
 {
@@ -270,15 +84,6 @@
 "isNew": false
 },
 {
-"title": "Research Program Manager & Partnerships, RL Capabilities",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
-"postedDate": "2026-12-22",
-"isNew": false
-},
-{
 "title": "Manager of Applied AI Architecture, FSI",
 "company": "Anthropic",
 "location": "San Francisco, CA | New York City, NY",
@@ -286,70 +91,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008",
 "postedDate": "2026-12-21",
 "isNew": false
-},
-{
-"title": "Associate Applied AI, Rotational Program",
-"company": "Anthropic",
-"location": "San Francisco, CA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
-"postedDate": "2026-12-18",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
-},
-"customer-support-service-ai-consultant": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Strategy & Operations Programs, Support",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Technical Systems Program Manager, Support",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
-"data-center-ai-infrastructure-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "growth-product-manager": {
 "companies": [
@@ -366,7 +110,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "legal-ai-consultant": {
 "companies": [
@@ -428,41 +172,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
-},
-"machine-learning-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "Machine Learning Engineer, Growth",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
-"personal-executive-development": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "Executive Recruiter, AMER",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee",
-"postedDate": "2026-12-19",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "privacy-engineer": {
 "companies": [
@@ -488,7 +198,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "product-operations-manager": {
 "companies": [
@@ -514,7 +224,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "product-security-engineer": {
 "companies": [
@@ -529,27 +239,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
 "postedDate": "2026-12-21",
 "isNew": false
-},
-{
-"title": "Staff+ Hypervisor Engineer, Security Labs",
-"company": "Anthropic",
-"location": "San Francisco, CA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Staff+ Security Engineer, Public Sector",
-"company": "Anthropic",
-"location": "Washington, DC",
-"state": "DC",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008",
-"postedDate": "2026-12-18",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "revenue-operations-manager": {
 "companies": [
@@ -575,7 +267,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "senior-manager": {
 "companies": [
@@ -592,22 +284,13 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "senior-manager-machine-learning-engineering": {
 "companies": [
 "OpenAI"
 ],
 "jobs": [
-{
-"title": "Machine Learning Engineer, Growth",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
-"postedDate": "2026-12-18",
-"isNew": false
-},
 {
 "title": "Senior Manager, Accounts Payable - Invoices",
 "company": "OpenAI",
@@ -618,40 +301,13 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "ai-research-scientist-applied-scientist": {
 "companies": [
 "OpenAI"
 ],
 "jobs": [
-{
-"title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
-"company": "OpenAI",
-"location": "US - Remote",
-"state": "Remote",
-"url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
-"company": "OpenAI",
-"location": "New York City",
-"state": "NY",
-"url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
-"postedDate": "2026-12-18",
-"isNew": false
-},
 {
 "title": "Research Program Manager & Partnerships, RL Capabilities",
 "company": "OpenAI",
@@ -671,58 +327,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
-},
-"ai-hardware-accelerator-systems-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
-"ai-agent-engineer-agentic-systems-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
-"it-support-specialist-it-technician": {
-"companies": [
-"Axon"
-],
-"jobs": [
-{
-"title": "Manager, Technical Support",
-"company": "Axon",
-"location": "Boston, Massachusetts, United States",
-"state": null,
-"url": "https://job-boards.greenhouse.io/axon/jobs/8229988003",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "business-operations-manager-strategy-operations": {
 "companies": [
@@ -756,23 +361,13 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8499999",
 "postedDate": "2026-12-21",
 "isNew": false
-},
-{
-"title": "Strategy & Operations Programs, Support",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/9747412d-a23d-48ba-bddd-ad1247c360f5",
-"postedDate": "2026-12-18",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "enterprise-account-executive-ai-sales": {
 "companies": [
-"Anthropic",
-"OpenAI"
+"Anthropic"
 ],
 "jobs": [
 {
@@ -783,18 +378,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008",
 "postedDate": "2026-12-22",
 "isNew": false
-},
-{
-"title": "Executive Recruiter, AMER",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee",
-"postedDate": "2026-12-19",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -827,19 +413,10 @@
 "state": "CA",
 "url": "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
 "postedDate": "2026-12-24",
-"isNew": true
-},
-{
-"title": "Applied AI Architect, Cyber Partnerships",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515203008",
-"postedDate": "2026-12-18",
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "financial-controller-comptroller-cfo": {
 "companies": [
@@ -854,18 +431,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008",
 "postedDate": "2026-12-22",
 "isNew": false
-},
-{
-"title": "Financial Controls & Governance, Corporate Controllership",
-"company": "Anthropic",
-"location": "San Francisco, CA; Seattle, WA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008",
-"postedDate": "2026-12-18",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "crm-engineer-salesforce-revenue-systems-engineer": {
 "companies": [
@@ -882,7 +450,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "gtm-growth-engineer-revenue-ai-engineer": {
 "companies": [
@@ -897,71 +465,9 @@
 "url": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12",
 "postedDate": "2026-12-21",
 "isNew": false
-},
-{
-"title": "Machine Learning Engineer, Growth",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/70042d81-4db6-4c5c-bdb2-76c133ee2917",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
-},
-"openai-ai-engineer-applied-ai-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "Applied AI Delivery Lead (Spanish-Speaking) - US Remote",
-"company": "OpenAI",
-"location": "US - Remote",
-"state": "Remote",
-"url": "https://jobs.ashbyhq.com/openai/47664555-5e33-4232-803d-db45dc10e7d1",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Applied AI Delivery Lead (Spanish-Speaking) - NYC",
-"company": "OpenAI",
-"location": "New York City",
-"state": "NY",
-"url": "https://jobs.ashbyhq.com/openai/7e83adcc-3816-4ba2-8a9a-80f954b408c1",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "Applied AI Delivery Lead (Spanish-Speaking) - San Francisco",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/a2e1c212-4512-4261-a653-73c22e38eea9",
-"postedDate": "2026-12-18",
-"isNew": false
-},
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "databricks-ai-engineer-agent-bricks-engineer": {
 "companies": [
@@ -987,41 +493,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-25"
-},
-"oracle-oci-ai-engineer-enterprise-ai-agent-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
-},
-"conversational-ai-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "AI Support Engineer, Ads - San Francisco (Weekend Shift)",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/2ed0de51-45ce-49fa-a8c0-1d11cf0731cd",
-"postedDate": "2026-12-18",
-"isNew": false
-}
-],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
@@ -1030,12 +502,21 @@
 ],
 "jobs": [
 {
-"title": "Technical Systems Program Manager, Support",
+"title": "Legal Program Manager, AI Model Development",
+"company": "Anthropic",
+"location": "San Francisco, CA | New York City, NY",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
+"postedDate": "2026-12-26",
+"isNew": true
+},
+{
+"title": "Research Program Manager & Partnerships, RL Capabilities",
 "company": "OpenAI",
 "location": "San Francisco",
 "state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/e1b8fd3a-315c-4480-9105-98228093d429",
-"postedDate": "2026-12-18",
+"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
+"postedDate": "2026-12-22",
 "isNew": false
 },
 {
@@ -1048,15 +529,6 @@
 "isNew": false
 },
 {
-"title": "Research Program Manager & Partnerships, RL Capabilities",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
-"postedDate": "2026-12-22",
-"isNew": false
-},
-{
 "title": "Manager of Applied AI Architecture, FSI",
 "company": "Anthropic",
 "location": "San Francisco, CA | New York City, NY",
@@ -1064,17 +536,8 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008",
 "postedDate": "2026-12-21",
 "isNew": false
-},
-{
-"title": "Associate Applied AI, Rotational Program",
-"company": "Anthropic",
-"location": "San Francisco, CA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
-"postedDate": "2026-12-18",
-"isNew": false
 }
 ],
-"asOf": "2026-12-25"
+"asOf": "2026-12-26"
 }
 }
