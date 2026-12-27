@@ -14,7 +14,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "ai-security-engineer": {
 "companies": [
@@ -31,7 +31,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "ai-support-engineer": {
 "companies": [
@@ -48,7 +48,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "technical-program-manager-ai-ml": {
 "companies": [
@@ -63,7 +63,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
 "postedDate": "2026-12-26",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Research Program Manager & Partnerships, RL Capabilities",
@@ -93,7 +93,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "growth-product-manager": {
 "companies": [
@@ -110,7 +110,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "legal-ai-consultant": {
 "companies": [
@@ -172,7 +172,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "privacy-engineer": {
 "companies": [
@@ -198,7 +198,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "product-operations-manager": {
 "companies": [
@@ -224,7 +224,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "product-security-engineer": {
 "companies": [
@@ -241,7 +241,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "revenue-operations-manager": {
 "companies": [
@@ -267,7 +267,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "senior-manager": {
 "companies": [
@@ -284,7 +284,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "senior-manager-machine-learning-engineering": {
 "companies": [
@@ -301,7 +301,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "ai-research-scientist-applied-scientist": {
 "companies": [
@@ -327,7 +327,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "business-operations-manager-strategy-operations": {
 "companies": [
@@ -363,7 +363,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "enterprise-account-executive-ai-sales": {
 "companies": [
@@ -380,7 +380,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -416,7 +416,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "financial-controller-comptroller-cfo": {
 "companies": [
@@ -433,24 +433,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
-},
-"crm-engineer-salesforce-revenue-systems-engineer": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Finance Systems Integration Engineer",
-"company": "Anthropic",
-"location": "San Francisco, CA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515771008",
-"postedDate": "2026-12-19",
-"isNew": false
-}
-],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "gtm-growth-engineer-revenue-ai-engineer": {
 "companies": [
@@ -467,7 +450,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "databricks-ai-engineer-agent-bricks-engineer": {
 "companies": [
@@ -493,7 +476,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
@@ -508,7 +491,7 @@
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
 "postedDate": "2026-12-26",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Research Program Manager & Partnerships, RL Capabilities",
@@ -538,6 +521,6 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-26"
+"asOf": "2026-12-27"
 }
 }
