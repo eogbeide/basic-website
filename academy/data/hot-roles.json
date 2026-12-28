@@ -1,35 +1,35 @@
 [
   {
-    "slug": "legal-ai-consultant",
-    "name": "Legal AI Consultant",
-    "count": 6,
-    "newCount": 6,
+    "slug": "strategic-partnerships-alliances-manager",
+    "name": "Strategic Partnerships / Alliances Manager",
+    "count": 4,
+    "newCount": 1,
     "skills": [
-      "Retrieval-Augmented Generation (RAG)",
-      "Natural Language Processing (NLP) & D\u2026",
-      "Graph Databases, Knowledge Graphs, Gr\u2026"
+      "Platform Strategy / Ecosystem Strateg\u2026",
+      "Business Cases / Unit Economics / Par\u2026",
+      "APIs / AI Platform / Product Partners\u2026"
     ]
   },
   {
-    "slug": "senior-manager-machine-learning-engineering",
-    "name": "Senior Manager, Machine Learning Engineering",
-    "count": 6,
-    "newCount": 1,
+    "slug": "technical-program-manager-ai-ml",
+    "name": "Technical Program Manager, AI/ML",
+    "count": 3,
+    "newCount": 0,
     "skills": [
-      "ML Systems / MLOps / Platform Enginee\u2026",
-      "Data Pipelines / Feature Stores / Ann\u2026",
-      "PyTorch / DDP / GPU Compute / Serving\u2026"
+      "Models / data / training / inference\u2026",
+      "Program framing / functional requirem\u2026",
+      "Offline/online metrics / golden sets\u2026"
     ]
   },
   {
-    "slug": "business-operations-manager-strategy-operations",
-    "name": "Business Operations Manager / Strategy & Operations",
-    "count": 6,
-    "newCount": 1,
+    "slug": "technical-program-manager-ai-inference",
+    "name": "Technical Program Manager, AI Inference",
+    "count": 3,
+    "newCount": 0,
     "skills": [
-      "Business Strategy / Systems Thinking\u2026",
-      "SQL & Analytics / Product & Business\u2026",
-      "Financial Modeling / Forecasting / Bu\u2026"
+      "Prefill/decode / GPU memory / model s\u2026",
+      "Critical path / dependencies / RACI /\u2026",
+      "TTFT / ITL / throughput / GPU utiliza\u2026"
     ]
   }
 ]
