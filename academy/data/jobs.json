@@ -14,7 +14,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "ai-security-engineer": {
 "companies": [
@@ -31,7 +31,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "ai-support-engineer": {
 "companies": [
@@ -48,7 +48,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "technical-program-manager-ai-ml": {
 "companies": [
@@ -82,35 +82,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008",
 "postedDate": "2026-12-22",
 "isNew": false
-},
-{
-"title": "Manager of Applied AI Architecture, FSI",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008",
-"postedDate": "2026-12-21",
-"isNew": false
 }
 ],
-"asOf": "2026-12-27"
-},
-"growth-product-manager": {
-"companies": [
-"GitLab"
-],
-"jobs": [
-{
-"title": "Staff Product Manager, Secrets Manager",
-"company": "GitLab",
-"location": "Remote, United States",
-"state": "Remote",
-"url": "https://job-boards.greenhouse.io/gitlab/jobs/8993229002",
-"postedDate": "2026-12-21",
-"isNew": false
-}
-],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "legal-ai-consultant": {
 "companies": [
@@ -134,45 +108,9 @@
 "url": "https://jobs.ashbyhq.com/harvey/182d8510-61ba-412e-b9e8-2a6548fc9af2",
 "postedDate": "2026-12-23",
 "isNew": false
-},
-{
-"title": "Director, Legal Engineering AMER",
-"company": "Harvey",
-"location": "New York",
-"state": "NY",
-"url": "https://jobs.ashbyhq.com/harvey/8930ecee-89c6-4089-9d07-1d6289ec5bfc",
-"postedDate": "2026-12-21",
-"isNew": false
-},
-{
-"title": "Head of Legal Engineering, In-House, AMER West",
-"company": "Harvey",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/harvey/99b8dd9e-76ef-42bc-9ad4-f8e52b45a889",
-"postedDate": "2026-12-21",
-"isNew": false
-},
-{
-"title": "Head of Legal Engineer, Product Specialist In-House, AMER East",
-"company": "Harvey",
-"location": "New York",
-"state": "NY",
-"url": "https://jobs.ashbyhq.com/harvey/adda0930-2164-4d2b-96bd-edf8d04d8e12",
-"postedDate": "2026-12-21",
-"isNew": false
-},
-{
-"title": "Head of Legal Engineer, Custom Solutions, AMER",
-"company": "Harvey",
-"location": "New York",
-"state": "NY",
-"url": "https://jobs.ashbyhq.com/harvey/8dad26e3-60ec-42ee-8d28-a22777462601",
-"postedDate": "2026-12-21",
-"isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "privacy-engineer": {
 "companies": [
@@ -198,7 +136,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "product-operations-manager": {
 "companies": [
@@ -224,7 +162,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "product-security-engineer": {
 "companies": [
@@ -241,7 +179,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "revenue-operations-manager": {
 "companies": [
@@ -267,41 +205,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
-},
-"senior-manager": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "Senior Manager, Accounts Payable - Invoices",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/c819f25d-cba3-4568-bfbf-570cf4ed5256",
-"postedDate": "2026-12-21",
-"isNew": false
-}
-],
-"asOf": "2026-12-27"
-},
-"senior-manager-machine-learning-engineering": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "Senior Manager, Accounts Payable - Invoices",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/c819f25d-cba3-4568-bfbf-570cf4ed5256",
-"postedDate": "2026-12-21",
-"isNew": false
-}
-],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "ai-research-scientist-applied-scientist": {
 "companies": [
@@ -327,11 +231,10 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "business-operations-manager-strategy-operations": {
 "companies": [
-"OpenAI",
 "Stripe"
 ],
 "jobs": [
@@ -343,27 +246,9 @@
 "url": "https://stripe.com/jobs/search?gh_jid=8501492",
 "postedDate": "2026-12-23",
 "isNew": false
-},
-{
-"title": "GTM Strategy & Operations, Commercial",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12",
-"postedDate": "2026-12-21",
-"isNew": false
-},
-{
-"title": "Operations Program Manager (Collections)",
-"company": "Stripe",
-"location": "San Francisco, NYC",
-"state": "NY",
-"url": "https://stripe.com/jobs/search?gh_jid=8499999",
-"postedDate": "2026-12-21",
-"isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "enterprise-account-executive-ai-sales": {
 "companies": [
@@ -380,7 +265,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -398,13 +283,13 @@
 "isNew": false
 },
 {
-"title": "Staff+ Security Engineer, Strategic Initiatives",
+"title": "Strategic Sourcing Business Partner, Life Sciences",
 "company": "Anthropic",
-"location": "New York City, NY; San Francisco, CA; Seattle, WA",
-"state": "NY",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
-"postedDate": "2026-12-21",
-"isNew": false
+"location": "San Francisco, CA; Seattle, WA",
+"state": "CA",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008",
+"postedDate": "2026-12-28",
+"isNew": true
 },
 {
 "title": "Head of Strategic Buying Programs",
@@ -414,9 +299,18 @@
 "url": "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
 "postedDate": "2026-12-24",
 "isNew": false
+},
+{
+"title": "Staff+ Security Engineer, Strategic Initiatives",
+"company": "Anthropic",
+"location": "New York City, NY; San Francisco, CA; Seattle, WA",
+"state": "NY",
+"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
+"postedDate": "2026-12-21",
+"isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "financial-controller-comptroller-cfo": {
 "companies": [
@@ -433,24 +327,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
-},
-"gtm-growth-engineer-revenue-ai-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "GTM Strategy & Operations, Commercial",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/071802bc-4af9-467b-8c64-b111db58eb12",
-"postedDate": "2026-12-21",
-"isNew": false
-}
-],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "databricks-ai-engineer-agent-bricks-engineer": {
 "companies": [
@@ -476,7 +353,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
@@ -510,17 +387,8 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008",
 "postedDate": "2026-12-22",
 "isNew": false
-},
-{
-"title": "Manager of Applied AI Architecture, FSI",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5468890008",
-"postedDate": "2026-12-21",
-"isNew": false
 }
 ],
-"asOf": "2026-12-27"
+"asOf": "2026-12-28"
 }
 }
