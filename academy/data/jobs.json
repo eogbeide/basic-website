@@ -1,59 +1,7 @@
 {
-"ai-research-engineer": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "Research Program Manager & Partnerships, RL Capabilities",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
-"postedDate": "2026-12-22",
-"isNew": false
-}
-],
-"asOf": "2026-12-28"
-},
-"ai-security-engineer": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Staff+ Security Engineer, Strategic Initiatives",
-"company": "Anthropic",
-"location": "New York City, NY; San Francisco, CA; Seattle, WA",
-"state": "NY",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
-"postedDate": "2026-12-21",
-"isNew": false
-}
-],
-"asOf": "2026-12-28"
-},
-"ai-support-engineer": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Product Support Specialist",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY; Seattle, WA; Washington, DC",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515416008",
-"postedDate": "2026-12-21",
-"isNew": false
-}
-],
-"asOf": "2026-12-28"
-},
 "technical-program-manager-ai-ml": {
 "companies": [
-"Anthropic",
-"OpenAI"
+"Anthropic"
 ],
 "jobs": [
 {
@@ -66,15 +14,6 @@
 "isNew": false
 },
 {
-"title": "Research Program Manager & Partnerships, RL Capabilities",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
-"postedDate": "2026-12-22",
-"isNew": false
-},
-{
 "title": "Technical Incident Manager, Safeguards",
 "company": "Anthropic",
 "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
@@ -84,7 +23,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "legal-ai-consultant": {
 "companies": [
@@ -110,48 +49,13 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-28"
-},
-"privacy-engineer": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Lead Privacy Counsel",
-"company": "Anthropic",
-"location": "San Francisco, CA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515849008",
-"postedDate": "2026-12-21",
-"isNew": false
-},
-{
-"title": "Privacy Governance Lead",
-"company": "Anthropic",
-"location": "San Francisco, CA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515831008",
-"postedDate": "2026-12-21",
-"isNew": false
-}
-],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "product-operations-manager": {
 "companies": [
 "Anthropic"
 ],
 "jobs": [
-{
-"title": "Product Operations Manager, Safeguards",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY; Seattle, WA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513336008",
-"postedDate": "2026-12-21",
-"isNew": false
-},
 {
 "title": "Worker Operations Manager, Human Data",
 "company": "Anthropic",
@@ -162,24 +66,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-28"
-},
-"product-security-engineer": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Staff+ Security Engineer, Strategic Initiatives",
-"company": "Anthropic",
-"location": "New York City, NY; San Francisco, CA; Seattle, WA",
-"state": "NY",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
-"postedDate": "2026-12-21",
-"isNew": false
-}
-],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "revenue-operations-manager": {
 "companies": [
@@ -194,44 +81,9 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008",
 "postedDate": "2026-12-22",
 "isNew": false
-},
-{
-"title": "Product Operations Manager, Safeguards",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY; Seattle, WA",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5513336008",
-"postedDate": "2026-12-21",
-"isNew": false
 }
 ],
-"asOf": "2026-12-28"
-},
-"ai-research-scientist-applied-scientist": {
-"companies": [
-"OpenAI"
-],
-"jobs": [
-{
-"title": "Research Program Manager & Partnerships, RL Capabilities",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
-"postedDate": "2026-12-22",
-"isNew": false
-},
-{
-"title": "Data Scientist, Identity",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996",
-"postedDate": "2026-12-22",
-"isNew": false
-}
-],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "business-operations-manager-strategy-operations": {
 "companies": [
@@ -248,7 +100,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "enterprise-account-executive-ai-sales": {
 "companies": [
@@ -265,7 +117,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -274,22 +126,13 @@
 ],
 "jobs": [
 {
-"title": "Research Program Manager & Partnerships, RL Capabilities",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
-"postedDate": "2026-12-22",
-"isNew": false
-},
-{
 "title": "Strategic Sourcing Business Partner, Life Sciences",
 "company": "Anthropic",
 "location": "San Francisco, CA; Seattle, WA",
 "state": "CA",
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008",
 "postedDate": "2026-12-28",
-"isNew": true
+"isNew": false
 },
 {
 "title": "Head of Strategic Buying Programs",
@@ -299,18 +142,9 @@
 "url": "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
 "postedDate": "2026-12-24",
 "isNew": false
-},
-{
-"title": "Staff+ Security Engineer, Strategic Initiatives",
-"company": "Anthropic",
-"location": "New York City, NY; San Francisco, CA; Seattle, WA",
-"state": "NY",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008",
-"postedDate": "2026-12-21",
-"isNew": false
 }
 ],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "financial-controller-comptroller-cfo": {
 "companies": [
@@ -327,7 +161,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "databricks-ai-engineer-agent-bricks-engineer": {
 "companies": [
@@ -342,23 +176,13 @@
 "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002",
 "postedDate": "2026-12-23",
 "isNew": false
-},
-{
-"title": "Founding Engineer (Staff level), Stealth AI Product",
-"company": "Databricks",
-"location": "New York City, New York",
-"state": "NY",
-"url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8997347002",
-"postedDate": "2026-12-22",
-"isNew": false
 }
 ],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
-"Anthropic",
-"OpenAI"
+"Anthropic"
 ],
 "jobs": [
 {
@@ -371,15 +195,6 @@
 "isNew": false
 },
 {
-"title": "Research Program Manager & Partnerships, RL Capabilities",
-"company": "OpenAI",
-"location": "San Francisco",
-"state": "CA",
-"url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3",
-"postedDate": "2026-12-22",
-"isNew": false
-},
-{
 "title": "Technical Incident Manager, Safeguards",
 "company": "Anthropic",
 "location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
@@ -389,6 +204,6 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-28"
+"asOf": "2026-12-29"
 }
 }
