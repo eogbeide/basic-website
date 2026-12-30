@@ -12,24 +12,24 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
 "postedDate": "2026-12-26",
 "isNew": false
-},
-{
-"title": "Technical Incident Manager, Safeguards",
-"company": "Anthropic",
-"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-"state": "MA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008",
-"postedDate": "2026-12-22",
-"isNew": false
 }
 ],
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "legal-ai-consultant": {
 "companies": [
 "Harvey"
 ],
 "jobs": [
+{
+"title": "Legal Engineer, Product Specialist - Remote (Bentonville, AR)",
+"company": "Harvey",
+"location": "Remote",
+"state": "Remote",
+"url": "https://jobs.ashbyhq.com/harvey/42937ad1-06d5-46ec-999a-cb7b1fe7752a",
+"postedDate": "2026-12-30",
+"isNew": true
+},
 {
 "title": "Legal Operations Engineer",
 "company": "Harvey",
@@ -49,75 +49,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-29"
-},
-"product-operations-manager": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Worker Operations Manager, Human Data",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008",
-"postedDate": "2026-12-22",
-"isNew": false
-}
-],
-"asOf": "2026-12-29"
-},
-"revenue-operations-manager": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Worker Operations Manager, Human Data",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5508454008",
-"postedDate": "2026-12-22",
-"isNew": false
-}
-],
-"asOf": "2026-12-29"
-},
-"business-operations-manager-strategy-operations": {
-"companies": [
-"Stripe"
-],
-"jobs": [
-{
-"title": "Marketing Operations, Events Program Manager",
-"company": "Stripe",
-"location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
-"state": "NY",
-"url": "https://stripe.com/jobs/search?gh_jid=8501492",
-"postedDate": "2026-12-23",
-"isNew": false
-}
-],
-"asOf": "2026-12-29"
-},
-"enterprise-account-executive-ai-sales": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Safeguards Enforcement Analyst, Account Abuse",
-"company": "Anthropic",
-"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-"state": "MA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008",
-"postedDate": "2026-12-22",
-"isNew": false
-}
-],
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -144,24 +76,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-29"
-},
-"financial-controller-comptroller-cfo": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Applied AI Architect, Financial Institutions (FSI)",
-"company": "Anthropic",
-"location": "Boston, MA; New York City, NY; San Francisco, CA; Washington, DC",
-"state": "MA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5472099008",
-"postedDate": "2026-12-22",
-"isNew": false
-}
-],
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "databricks-ai-engineer-agent-bricks-engineer": {
 "companies": [
@@ -178,7 +93,7 @@
 "isNew": false
 }
 ],
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 },
 "technical-program-manager-ai-inference": {
 "companies": [
@@ -193,17 +108,8 @@
 "url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
 "postedDate": "2026-12-26",
 "isNew": false
-},
-{
-"title": "Technical Incident Manager, Safeguards",
-"company": "Anthropic",
-"location": "Boston, MA; New York City, NY; San Francisco, CA; Seattle, WA; Washington, DC",
-"state": "MA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5518005008",
-"postedDate": "2026-12-22",
-"isNew": false
 }
 ],
-"asOf": "2026-12-29"
+"asOf": "2026-12-30"
 }
 }
