@@ -1,21 +1,4 @@
 {
-"technical-program-manager-ai-ml": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Legal Program Manager, AI Model Development",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
-"postedDate": "2026-12-26",
-"isNew": false
-}
-],
-"asOf": "2027-01-01"
-},
 "legal-ai-consultant": {
 "companies": [
 "Harvey"
@@ -31,7 +14,7 @@
 "isNew": false
 }
 ],
-"asOf": "2027-01-01"
+"asOf": "2027-01-02"
 },
 "strategic-partnerships-alliances-manager": {
 "companies": [
@@ -48,23 +31,6 @@
 "isNew": false
 }
 ],
-"asOf": "2027-01-01"
-},
-"technical-program-manager-ai-inference": {
-"companies": [
-"Anthropic"
-],
-"jobs": [
-{
-"title": "Legal Program Manager, AI Model Development",
-"company": "Anthropic",
-"location": "San Francisco, CA | New York City, NY",
-"state": "CA",
-"url": "https://job-boards.greenhouse.io/anthropic/jobs/5516474008",
-"postedDate": "2026-12-26",
-"isNew": false
-}
-],
-"asOf": "2027-01-01"
+"asOf": "2027-01-02"
 }
 }
